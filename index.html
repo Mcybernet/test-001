@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kopi Senja - kedai kopi hangat untuk menemani harimu.">
+  <title>Kopi Senja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Kopi Senja beranda">
+        <span class="brand-mark" aria-hidden="true">☕</span>
+        <span class="brand-name">Kopi Senja</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#menu">Menu</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak" class="btn btn-small">Kunjungi Kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Kedai Kopi Lokal</p>
+          <h1>Secangkir hangat untuk <span class="highlight">hari yang lebih baik</span>.</h1>
+          <p class="hero-lead">
+            Kopi Senja menyajikan racikan kopi pilihan dari biji lokal terbaik.
+            Tempat yang pas untuk bekerja, bercerita, atau sekadar menikmati jeda.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn">Lihat Menu</a>
+            <a href="#tentang" class="btn btn-ghost">Cerita Kami</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">20+</span>
+              <span class="stat-label">Varian minuman</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Biji lokal</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">Rating pelanggan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cup-card">
+            <div class="cup-glow"></div>
+            <div class="cup">
+              <div class="cup-steam">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="cup-body">
+                <div class="cup-latte">
+                  <span class="latte-heart"></span>
+                </div>
+              </div>
+              <div class="cup-handle"></div>
+              <div class="cup-saucer"></div>
+            </div>
+            <p class="cup-caption">Signature Latte</p>
+            <p class="cup-price">Rp 28.000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu / Features -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Menu Favorit</p>
+          <h2>Pilihan yang selalu bikin balik lagi</h2>
+          <p class="section-lead">Dibuat dengan bahan segar, disajikan dengan sepenuh hati.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a3 3 0 1 1 0 6h-1"/>
+                <path d="M3 8h14v5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8z"/>
+                <path d="M6 2v2M10 2v2M14 2v2"/>
+              </svg>
+            </div>
+            <h3>Es Kopi Susu Senja</h3>
+            <p>Perpaduan espresso, susu segar, dan gula aren yang lembut. Manisnya pas.</p>
+            <span class="card-tag">Best Seller</span>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                <line x1="6" y1="1" x2="6" y2="4"/>
+                <line x1="10" y1="1" x2="10" y2="4"/>
+                <line x1="14" y1="1" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <h3>Manual Brew</h3>
+            <p>Single origin berganti tiap minggu. Nikmati karakter asli biji kopi Nusantara.</p>
+            <span class="card-tag">Pilihan Barista</span>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C8 7 5 10.5 5 14.5a7 7 0 0 0 14 0C19 10.5 16 7 12 2z"/>
+                <path d="M9 15a3 3 0 0 0 5 1"/>
+              </svg>
+            </div>
+            <h3>Non-Kopi</h3>
+            <p>Matcha, cokelat, dan teh artisan untuk kamu yang ingin sesuatu yang berbeda.</p>
+            <span class="card-tag">Menyegarkan</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-soft" id="tentang">
+      <div class="container about-grid">
+        <div class="about-visual" aria-hidden="true">
+          <div class="photo-stack">
+            <div class="photo photo-a">
+              <div class="photo-inner">
+                <span class="photo-emoji">🌿</span>
+                <span class="photo-text">Biji pilihan</span>
+              </div>
+            </div>
+            <div class="photo photo-b">
+              <div class="photo-inner">
+                <span class="photo-emoji">🤎</span>
+                <span class="photo-text">Diseduh hangat</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">Tentang Kami</p>
+          <h2>Lebih dari sekadar kopi</h2>
+          <p>
+            Kopi Senja lahir dari kecintaan pada kopi lokal dan ruang yang nyaman.
+            Kami percaya secangkir kopi yang baik bisa memperlambat waktu sebentar,
+            memberi ruang untuk obrolan, ide, dan istirahat yang berarti.
+          </p>
+          <ul class="checklist">
+            <li><span class="check" aria-hidden="true">✓</span><span>Biji kopi langsung dari petani lokal</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span>Ruang nyaman dengan Wi-Fi cepat</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span>Barista ramah yang siap meracik favoritmu</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / Contact -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="cta">
+          <div class="cta-text">
+            <p class="eyebrow">Kunjungi Kami</p>
+            <h2>Yuk, mampir sore ini</h2>
+            <p>Jl. Melati No. 12, Kota Bahagia &middot; Buka setiap hari 08.00 - 22.00</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Buka di Maps</a>
+            <a class="btn btn-ghost-light" href="mailto:halo@kopisenja.id">halo@kopisenja.id</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span aria-hidden="true">☕</span> Kopi Senja</p>
+      <p class="footer-copy">&copy; 2026 Kopi Senja. Dibuat dengan hangat.</p>
+    </div>
+  </footer>
+</body>
+</html>
